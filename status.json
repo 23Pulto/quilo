@@ -1,1 +1,22 @@
-
+{
+  "products": [
+    {
+      "name": "fortnite",
+      "status": "down",
+      "last_updated": "2026-12-10",
+      "expiration_date": "2027-01-31"
+    },
+    {
+      "name": "temp",
+      "status": "updating",
+      "last_updated": "2026-12-17",
+      "expiration_date": "2027-01-31"
+    },
+    {
+      "name": "cs2",
+      "status": "up",
+      "last_updated": "2026-12-23",
+      "expiration_date": "2027-01-31"
+    }
+  ]
+}
